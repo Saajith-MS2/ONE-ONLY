@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Custom Poster Order | ONE&ONLY Posters</title>
+  <link rel="stylesheet" href="style-home.css" />
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="ONE&ONLY Logo" class="logo" />
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="custom.html" aria-current="page">Custom</a>
+    </nav>
+  </header>
+
+  <!-- Popup Modal -->
+  <div id="customOrderModal" class="modal" style="display:block;" role="dialog" aria-modal="true" aria-labelledby="customOrderTitle">
+    <div class="modal-content enhanced-modal">
+      <button class="close-btn" aria-label="Close Custom Modal" onclick="backToHome()">&times;</button>
+      <header class="modal-header">
+        <h2 id="customOrderTitle">Custom Poster Order</h2>
+      </header>
+      <section class="modal-body">
+        <ul style="margin-bottom:1.5em;">
+          <li>Your photo must be <b>HD (High Definition)</b></li>
+          <li>You can add any custom text</li>
+          <li>Price: <b>₹45 for A4</b> | <b>₹55 for A3</b></li>
+          <li><i>No promotional offers</i> apply to custom posters</li>
+        </ul>
+        <p style="margin-bottom:0.5em;">Proceed to order your custom poster via WhatsApp?</p>
+      </section>
+      <footer class="modal-footer" style="display: flex; gap: 10px; justify-content: flex-end;">
+        <button class="cta-button" onclick="orderOnWhatsApp()">Yes</button>
+        <button class="cta-button" onclick="backToHome()">No</button>
+      </footer>
+    </div>
+  </div>
+
+  <footer class="footer"></footer>
+
+  <script>
+    // Go back to home.html
+    function backToHome() {
+      window.location.href = "home.html";
+    }
+
+    // Redirect to WhatsApp with message
+   function orderOnWhatsApp() {
+  var number = "917448467342";
+  var text = encodeURIComponent(
+    "I am interested in ordering a custom poster with the following details:\n" +
+    "- High-resolution photo provided\n" +
+    "- Custom text to be added: [Please specify]\n" +
+    "- Desired size: [A4 or A3]\n\n" +
+    "Pricing: ₹45 for A4 and ₹55 for A3 (Please note that promotional offers do not apply to custom orders).\n\n" +
+    "Thank you."
+  );
+  var url = "https://wa.me/" + number + "?text=" + text;
+  window.location.href = url;
+}
+
+    // Optional: Close modal on ESC key
+    document.addEventListener('keydown', function(e) {
+      if(e.key === "Escape") backToHome();
+    });
+
+    // Ensure body doesn't scroll behind modal (optional)
+    document.body.style.overflow = 'hidden';
+  </script>
+</body>
+</html>

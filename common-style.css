@@ -1,0 +1,289 @@
+  /* General Reset */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Body and basic styling */
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.5;
+  }
+
+  /* Header styling */
+  header {
+    background-color: #00bcf5;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+  }
+
+  nav a, nav .dropbtn {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  nav a:hover, nav .dropbtn:hover {
+    text-decoration: underline;
+  }
+
+  /* Dropdown menu styling */
+  .dropdown {
+    position: relative;
+    display: inline-block;
+  }
+
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 140px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    z-index: 10;
+    border-radius: 4px;
+    padding: 5px 0;
+  }
+
+  .dropdown-content a {
+    color: #333;
+    padding: 8px 15px;
+    text-decoration: none;
+    display: block;
+    font-weight: normal;
+  }
+
+  .dropdown-content a:hover {
+    background-color: #00bcf5;
+    color: white;
+  }
+
+  .dropdown:hover .dropdown-content,
+  .dropdown:focus-within .dropdown-content {
+    display: block;
+  }
+
+  /* Marquee banner */
+  .marquee-banner {
+    background-color: #007bbd;
+    color: white;
+    font-weight: bold;
+    padding: 8px 10px;
+    font-size: 0.95rem;
+  }
+
+  /* Special offer section */
+  .special-offer {
+    background-color: #e1f5fd;
+    border: 1px solid #00a1e0;
+    padding: 15px 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    border-radius: 6px;
+    text-align: center;
+    color: #007bbd;
+  }
+
+  .special-offer h2 {
+    margin-bottom: 8px;
+  }
+
+  /* Main container */
+  main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+  }
+
+  /* Section title */
+  h2 {
+    margin-bottom: 20px;
+  }
+
+  /* Product Grid Section */
+  .product-grid {
+    padding: 0 10px;
+  }
+
+  /* Container for all products */
+  .products-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  /* Individual product cards */
+  .product {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    width: 220px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease;
+  }
+
+  .product:hover {
+    transform: translateY(-5px);
+  }
+
+  /* Product image */
+  .product img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+
+  /* Sale tag */
+  .sale-tag {
+    position: absolute;
+    background-color: #e53935;
+    color: white;
+    font-weight: bold;
+    font-size: 0.75rem;
+    padding: 3px 7px;
+    border-radius: 4px;
+    top: 10px;
+    left: 10px;
+    pointer-events: none;
+  }
+
+  /* Product title and code */
+  .product p {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #222;
+    min-height: 24px; /* To maintain consistent height even if text is missing */
+  }
+
+  .item-code {
+    font-weight: 400;
+    color: #666;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+  }
+
+  /* Size dropdown and label */
+  .size-select {
+    width: 100%;
+    padding: 6px 8px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+
+  /* Price display */
+  .price-display {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: #444;
+  }
+
+  .price-display span {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .price-display s {
+    color: #999;
+    font-size: 0.8rem;
+    margin-top: 2px;
+  }
+
+  /* Quantity dropdown */
+  .qty-select {
+    width: 100%;
+    padding: 6px 8px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+
+  /* Add to cart button */
+  .add-to-cart-btn {
+    background-color: #00bcf5;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+  }
+
+  .add-to-cart-btn:hover,
+  .add-to-cart-btn:focus {
+    background-color: #0096d6;
+    outline: none;
+  }
+
+  /* Accessibility helper class to hide labels */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    border: 0;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .products-container {
+      justify-content: center;
+      gap: 15px;
+    }
+    .product {
+      width: 46%;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .product {
+      width: 100%;
+    }
+    header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    nav a, nav .dropbtn {
+      margin: 5px 10px 0 0;
+    }
+  }
+.logo {
+  height: 40px;        /* Or whatever small size you want */
+  width: auto;         /* Maintains aspect ratio */
+  vertical-align: middle; /* Aligns with the text, if any */
+  /* Optional: Add margin if you want space beside it */
+  margin-right: 16px;
+}

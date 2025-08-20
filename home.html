@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ONE&ONLY Posters</title>
+  <link rel="stylesheet" href="style-home.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="ONE&ONLY Logo" class="logo" />
+
+    <nav>
+      <a href="home.html" aria-current="page">Home</a>
+      <div class="dropdown" role="navigation">
+        <button class="dropbtn" aria-haspopup="true" aria-expanded="false" aria-controls="dropdown-menu">Categories</button>
+        <div class="dropdown-content" id="dropdown-menu" role="menu">
+          <a href="automobiles.html" role="menuitem">Automobile</a>
+          <a href="fandom.html" role="menuitem">Fandom</a>
+          <a href="tamilmovies.html" role="menuitem">Tamil Movies</a>
+          <a href="english.html" role="menuitem">English Movies</a>
+          <a href="song.html" role="menuitem">Music & Artists</a>
+          <a href="cricket.html" role="menuitem">Cricket</a>
+          <a href="football.html" role="menuitem">Football</a>
+          <a href="harry.html" role="menuitem">Harry Potter</a>
+          <a href="stranger.html" role="menuitem">STRANGER THINGS</a>
+        </div>
+      </div>
+      <a href="custom.html">Custom</a>
+      <a href="cart.html" class="cart-link" aria-label="View Cart">
+        🛒 Cart <span class="cart-count" aria-live="polite">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Search bar temporarily disabled -->
+  <!--
+  <input type="text" id="posterSearch" placeholder="Search posters..." class="search-bar" aria-label="Search posters" />
+  -->
+
+  <div class="marquee-banner" aria-label="Special Offers">
+    <marquee behavior="scroll" direction="left" scrollamount="6" aria-hidden="true">
+      🛒 Buy 10 A3 posters at ₹500 & get 4 FREE | Or get 10 for just ₹400! — Free delivery in PSGCAS — Pay on delivery available — Order now on WhatsApp 📱
+    </marquee>
+  </div>
+
+  <!-- Special Offer Popup Modal -->
+  <div id="offerModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="offerTitle" aria-describedby="offerDesc" tabindex="-1">
+  <div class="modal-content enhanced-modal">
+    <button class="close-btn" aria-label="Close Offer Modal" onclick="closeModal()">&times;</button>
+    <header class="modal-header">
+      <h2 id="offerTitle">🎉 Special Introductory Offer!</h2>
+    </header>
+    <section class="modal-body" id="offerDesc">
+      <p><strong>Buy 10 Posters, Get 4 FREE!</strong></p>
+      <p>
+        Order 10 posters of the same size, and automatically get <strong>4 extra posters FREE</strong> – no extra cost!
+      </p>
+      <div class="price-info">
+        <div>
+          <span class="price-new">A4: ₹40</span>
+          <span class="price-old">₹60</span>
+        </div>
+        <div>
+          <span class="price-new">A3: ₹50</span>
+          <span class="price-old">₹80</span>
+        </div>
+      </div>
+      <p class="cta-text">
+        Grab this offer now and decorate your space with amazing posters at unbeatable prices!
+      </p>
+    </section>
+    <footer class="modal-footer">
+      <button class="cta-button" onclick="closeModal()">Shop Now</button>
+    </footer>
+  </div>
+</div>
+
+  <section class="special-offer" aria-label="Current Special Offer">
+    <h2>OUR TOP SELLERS</h2>
+    <p></p>
+  </section>
+
+  <main>
+  <section class="product-grid" aria-label="Poster Collection" id="productsGrid">
+
+   <!-- CR58 -->
+    <article class="product" role="region" aria-labelledby="cr58-title" data-name="xxxx" data-code="CR58">
+      <img src="cricket/cr58.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr58-title"> 18 </p>
+      <p class="item-code">Item Code: <strong>CR58</strong></p>
+      <label for="size-select-CR58" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR58" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR58" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR58" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR58')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+
+<!-- CR61 -->
+    <article class="product" role="region" aria-labelledby="cr61-title" data-name="xxxx" data-code="CR61">
+      <img src="cricket/cr61.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr61-title">The Saviour</p>
+      <p class="item-code">Item Code: <strong>CR61</strong></p>
+      <label for="size-select-CR61" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR61" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR61" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR61" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR61')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- CR45 -->
+    <article class="product" role="region" aria-labelledby="cr45-title" data-name="xxxx" data-code="CR45">
+      <img src="cricket/cr45.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr45-title">CHAMPIONS </p>
+      <p class="item-code">Item Code: <strong>CR45</strong></p>
+      <label for="size-select-CR45" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR45" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR45" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR45" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR45')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- CR40 -->
+    <article class="product" role="region" aria-labelledby="cr40-title" data-name="xxxx" data-code="CR40">
+      <img src="cricket/cr40.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr40-title">YEAR OF 18</p>
+      <p class="item-code">Item Code: <strong>CR40</strong></p>
+      <label for="size-select-CR40" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR40" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR40" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR39" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR39')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- CR30 -->
+    <article class="product" role="region" aria-labelledby="cr30-title" data-name="xxxx" data-code="CR30">
+      <img src="cricket/cr30.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr30-title">King KOHLI</p>
+      <p class="item-code">Item Code: <strong>CR30</strong></p>
+      <label for="size-select-CR30" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR30" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR30" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR30" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR30')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+ <!-- CR7 -->
+    <article class="product" role="region" aria-labelledby="cr7-title" data-name="xxxx" data-code="CR7">
+      <img src="cricket/cr7.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr7-title">MS DHONI AND VIRAT</p>
+      <p class="item-code">Item Code: <strong>CR7</strong></p>
+      <label for="size-select-CR7" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR7" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR7" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR7" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR7')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+
+ <!-- CR17 -->
+    <article class="product" role="region" aria-labelledby="cr17-title" data-name="xxxx" data-code="CR17">
+      <img src="cricket/cr17.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr17-title">MS DHONI</p>
+      <p class="item-code">Item Code: <strong>CR17</strong></p>
+      <label for="size-select-CR17" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR17" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR17" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR17" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR17')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- CR31 -->
+    <article class="product" role="region" aria-labelledby="cr31-title" data-name="xxxx" data-code="CR31">
+      <img src="cricket/cr31.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr31-title">Iruga Bhai</p>
+      <p class="item-code">Item Code: <strong>CR31</strong></p>
+      <label for="size-select-CR31" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR31" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR31" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR31" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR31')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+ <!-- CR38 -->
+    <article class="product" role="region" aria-labelledby="cr38-title" data-name="xxxx" data-code="CR38">
+      <img src="cricket/cr38.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr38-title">VIRAT KOHLI</p>
+      <p class="item-code">Item Code: <strong>CR38</strong></p>
+      <label for="size-select-CR38" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR38" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR38" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR38" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR38')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- CR2 -->
+    <article class="product" role="region" aria-labelledby="cr2-title" data-name="xxxx" data-code="CR2">
+      <img src="cricket/cr2.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr2-title">MS DHONI AND VIRAT </p>
+      <p class="item-code">Item Code: <strong>CR2</strong></p>
+      <label for="size-select-CR2" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR2" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR2" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR2" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR2')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+
+<!-- CR28 -->
+    <article class="product" role="region" aria-labelledby="cr28-title" data-name="xxxx" data-code="CR28">
+      <img src="cricket/cr28.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr28-title">The MS DHONI</p>
+      <p class="item-code">Item Code: <strong>CR28</strong></p>
+      <label for="size-select-CR28" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR28" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR28" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR28" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR28')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+
+    <!-- CR29 -->
+    <article class="product" role="region" aria-labelledby="cr29-title" data-name="xxxx" data-code="CR29">
+      <img src="cricket/cr29.jpg" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="cr29-title">MS DHONI</p>
+      <p class="item-code">Item Code: <strong>CR29</strong></p>
+      <label for="size-select-CR29" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-CR29" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-CR29" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-CR29" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('CR29')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- fo15 -->
+    <article class="product" role="region" aria-labelledby="fo15-title" data-name="xxxx" data-code="fo15">
+      <img src="football/FO15.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="fo15-title">MESSI</p>
+      <p class="item-code">Item Code: <strong>fo15</strong></p>
+      <label for="size-select-fo15" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-fo15" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-fo15" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-fo15" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('fo15')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+    <!-- fo28 -->
+    <article class="product" role="region" aria-labelledby="fo28-title" data-name="xxxx" data-code="fo28">
+      <img src="football/FO28.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="fo28-title">Believe CR7</p>
+      <p class="item-code">Item Code: <strong>fo28</strong></p>
+      <label for="size-select-fo28" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-fo28" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-fo28" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-fo28" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('fo28')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+ <!-- fo25 -->
+    <article class="product" role="region" aria-labelledby="fo25-title" data-name="xxxx" data-code="fo25">
+      <img src="football/FO25.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="fo25-title">Redemptiom</p>
+      <p class="item-code">Item Code: <strong>fo25</strong></p>
+      <label for="size-select-fo25" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-fo25" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-fo25" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-fo25" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('fo25')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- fo11 -->
+    <article class="product" role="region" aria-labelledby="fo11-title" data-name="xxxx" data-code="fo11">
+      <img src="football/FO11.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="fo11-title">Messi Revenge</p>
+      <p class="item-code">Item Code: <strong>fo11</strong></p>
+      <label for="size-select-fo11" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-fo11" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-fo11" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-fo11" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('fo11')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- fo53 -->
+    <article class="product" role="region" aria-labelledby="fo52-title" data-name="xxxx" data-code="fo52">
+      <img src="football/FO53.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="fo52-title">REVENGE</p>
+      <p class="item-code">Item Code: <strong>fo53</strong></p>
+      <label for="size-select-fo52" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-fo52" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-fo52" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-fo52" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('fo52')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+    <!-- fo2 -->
+    <article class="product" role="region" aria-labelledby="fo2-title" data-name="xxxx" data-code="fo2">
+      <img src="football/FO2.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="fo2-title">Kylian Mbappé </p>
+      <p class="item-code">Item Code: <strong>fo2</strong></p>
+      <label for="size-select-fo2" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-fo2" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-fo2" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-fo2" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('fo2')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+ <!-- fo33 -->
+    <article class="product" role="region" aria-labelledby="fo33-title" data-name="xxxx" data-code="fo33">
+      <img src="football/FO33.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="fo33-title">FOCUS cr7</p>
+      <p class="item-code">Item Code: <strong>fo33</strong></p>
+      <label for="size-select-fo33" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-fo33" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-fo33" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-fo33" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('fo33')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- fo8 -->
+    <article class="product" role="region" aria-labelledby="fo8-title" data-name="xxxx" data-code="fo8">
+      <img src="football/FO8.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="fo8-title">CR7 </p>
+      <p class="item-code">Item Code: <strong>fo8</strong></p>
+      <label for="size-select-fo8" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-fo8" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-fo8" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-fo8" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('fo8')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+ <!-- te6 -->
+    <article class="product" role="region" aria-labelledby="te6-title" data-name="xxxx" data-code="te6">
+      <img src="tamilmovies/te6.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te6-title">Thalapathi Movie</p>
+      <p class="item-code">Item Code: <strong>te6</strong></p>
+      <label for="size-select-te6" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te6" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te6" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te6" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te6')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te54 -->
+    <article class="product" role="region" aria-labelledby="te54-title" data-name="xxxx" data-code="te54">
+      <img src="tamilmovies/te54.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te54-title">STR</p>
+      <p class="item-code">Item Code: <strong>te54</strong></p>
+      <label for="size-select-te54" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te54" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te54" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te54" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te54')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te2 -->
+    <article class="product" role="region" aria-labelledby="te2-title" data-name="xxxx" data-code="te2">
+      <img src="tamilmovies/te2.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te2-title">SURYA-V1000 </p>
+      <p class="item-code">Item Code: <strong>te2</strong></p>
+      <label for="size-select-te2" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te2" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te2" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te2" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te2')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te20 -->
+    <article class="product" role="region" aria-labelledby="te20-title" data-name="xxxx" data-code="te20">
+      <img src="tamilmovies/te20.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te20-title">Kamal</p>
+      <p class="item-code">Item Code: <strong>te20</strong></p>
+      <label for="size-select-te20" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te20" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te20" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te20" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te20')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te13 -->
+    <article class="product" role="region" aria-labelledby="te13-title" data-name="xxxx" data-code="te13">
+      <img src="tamilmovies/te13.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te13-title">POWER HOUSE</p>
+      <p class="item-code">Item Code: <strong>te13</strong></p>
+      <label for="size-select-te13" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te13" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te13" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te13" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te13')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+
+
+<!-- te11 -->
+    <article class="product" role="region" aria-labelledby="te11-title" data-name="xxxx" data-code="te11">
+      <img src="tamilmovies/te11.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te11-title">JD</p>
+      <p class="item-code">Item Code: <strong>te11</strong></p>
+      <label for="size-select-te11" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te11" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te11" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te11" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te11')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te3 -->
+    <article class="product" role="region" aria-labelledby="te3-title" data-name="xxxx" data-code="te3">
+      <img src="tamilmovies/te3.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te3-title">SwayPathi</p>
+      <p class="item-code">Item Code: <strong>te3</strong></p>
+      <label for="size-select-te3" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te3" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te3" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te3" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te3')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+    <!-- te58 -->
+    <article class="product" role="region" aria-labelledby="te58-title" data-name="xxxx" data-code="te58">
+      <img src="tamilmovies/te58.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te58-title"> Red Dragon </p>
+      <p class="item-code">Item Code: <strong>te58</strong></p>
+      <label for="size-select-te58" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te58" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te58" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te58" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te58')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+ <!-- te56 -->
+    <article class="product" role="region" aria-labelledby="te56-title" data-name="xxxx" data-code="te56">
+      <img src="tamilmovies/te56.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te56-title">ARYA</p>
+      <p class="item-code">Item Code: <strong>te56</strong></p>
+      <label for="size-select-te56" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te56" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te56" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te56" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te56')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+ <!-- te52 -->
+    <article class="product" role="region" aria-labelledby="te52-title" data-name="xxxx" data-code="te52">
+      <img src="tamilmovies/te52.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te52-title">SELF MADE AK</p>
+      <p class="item-code">Item Code: <strong>te52</strong></p>
+      <label for="size-select-te52" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te52" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te52" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te52" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te52')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te44 -->
+    <article class="product" role="region" aria-labelledby="te44-title" data-name="xxxx" data-code="te44">
+      <img src="tamilmovies/te44.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te44-title">AK-INTENSE</p>
+      <p class="item-code">Item Code: <strong>te44</strong></p>
+      <label for="size-select-te44" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te44" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te44" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te44" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te44')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te10 -->
+    <article class="product" role="region" aria-labelledby="te10-title" data-name="xxxx" data-code="te10">
+      <img src="tamilmovies/te10.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te10-title">Dhanush</p>
+      <p class="item-code">Item Code: <strong>te10</strong></p>
+      <label for="size-select-te10" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te10" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te10" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te10" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te10')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te34 -->
+    <article class="product" role="region" aria-labelledby="te34-title" data-name="xxxx" data-code="te34">
+      <img src="tamilmovies/te34.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te34-title">JD</p>
+      <p class="item-code">Item Code: <strong>te34</strong></p>
+      <label for="size-select-te34" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te34" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te34" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te34" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te34')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te59 -->
+    <article class="product" role="region" aria-labelledby="te59-title" data-name="xxxx" data-code="te59">
+      <img src="tamilmovies/te59.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te59-title">AKKK!!!!</p>
+      <p class="item-code">Item Code: <strong>te59</strong></p>
+      <label for="size-select-te59" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te59" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te59" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te59" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te59')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te19 -->
+    <article class="product" role="region" aria-labelledby="te19-title" data-name="xxxx" data-code="te19">
+      <img src="tamilmovies/te19.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te19-title">Thalapathy Movie</p>
+      <p class="item-code">Item Code: <strong>te19</strong></p>
+      <label for="size-select-te19" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te19" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te19" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te19" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te19')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- te26 -->
+    <article class="product" role="region" aria-labelledby="te26-title" data-name="xxxx" data-code="te26">
+      <img src="tamilmovies/te26.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="te26-title">COOLIE DEVA</p>
+      <p class="item-code">Item Code: <strong>te26</strong></p>
+      <label for="size-select-te26" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-te26" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-te26" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-te26" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('te26')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- SO9 -->
+    <article class="product" role="region" aria-labelledby="so9-title" data-name="xxxx" data-code="SO9">
+      <img src="songs/so9.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="so9-title">Oh Kadhal Kanmani</p>
+      <p class="item-code">Item Code: <strong>SO9</strong></p>
+      <label for="size-select-SO9" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-SO9" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-SO9" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-SO9" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('SO9')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- SO12 -->
+    <article class="product" role="region" aria-labelledby="so12-title" data-name="xxxx" data-code="SO12">
+      <img src="songs/so12.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="so12-title">Artic Monkeys</p>
+      <p class="item-code">Item Code: <strong>SO12</strong></p>
+      <label for="size-select-SO12" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-SO12" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-SO12" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-SO12" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('SO12')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- SO13 -->
+    <article class="product" role="region" aria-labelledby="so13-title" data-name="xxxx" data-code="SO13">
+      <img src="songs/so13.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="so13-title">Lana Del Rey 2</p>
+      <p class="item-code">Item Code: <strong>SO13</strong></p>
+      <label for="size-select-SO13" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-SO13" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-SO13" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-SO13" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('SO13')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- SO16 -->
+    <article class="product" role="region" aria-labelledby="so16-title" data-name="xxxx" data-code="SO16">
+      <img src="songs/so16.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="so16-title">Billie </p>
+      <p class="item-code">Item Code: <strong>SO16</strong></p>
+      <label for="size-select-SO16" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-SO16" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-SO16" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-SO16" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('SO16')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+
+    <!-- SO2 -->
+    <article class="product" role="region" aria-labelledby="so2-title" data-name="xxxx" data-code="SO2">
+      <img src="songs/so2.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="so2-title">Lana Del Rey</p>
+      <p class="item-code">Item Code: <strong>SO2</strong></p>
+      <label for="size-select-SO2" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-SO2" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-SO2" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-SO2" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('SO2')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- SO4 -->
+    <article class="product" role="region" aria-labelledby="so4-title" data-name="xxxx" data-code="SO4">
+      <img src="songs/so4.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="so4-title">AR Rahman</p>
+      <p class="item-code">Item Code: <strong>SO4</strong></p>
+      <label for="size-select-SO4" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-SO4" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-SO4" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-SO4" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('SO4')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- SO6 -->
+    <article class="product" role="region" aria-labelledby="so6-title" data-name="xxxx" data-code="SO6">
+      <img src="songs/so6.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="so6-title">U1</p>
+      <p class="item-code">Item Code: <strong>SO6</strong></p>
+      <label for="size-select-SO6" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-SO6" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-SO6" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-SO6" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('SO6')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- SO7 -->
+    <article class="product" role="region" aria-labelledby="so7-title" data-name="xxxx" data-code="SO7">
+      <img src="songs/so7.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="so7-title">Aniruth</p>
+      <p class="item-code">Item Code: <strong>SO7</strong></p>
+      <label for="size-select-SO7" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-SO7" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-SO7" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-SO7" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('SO7')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- EM31 -->
+    <article class="product" role="region" aria-labelledby="em31-title" data-name="xxxx" data-code="EM31">
+      <img src="englishmovies/em31.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="em31-title">F1 Movie Poster</p>
+      <p class="item-code">Item Code: <strong>EM31</strong></p>
+      <label for="size-select-EM31" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-EM31" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-EM31" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-EM31" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('EM31')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- AT109 -->
+    <article class="product" role="region" aria-labelledby="at109-title" data-name="xxxx" data-code="AT109">
+      <img src="automobile/at109.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="at109-title">PORSHE 911    </p>
+      <p class="item-code">Item Code: <strong>AT109</strong></p>
+      <label for="size-select-AT109" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-AT109" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-AT109" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-AT109" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('AT109')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<!-- AT111 -->
+    <article class="product" role="region" aria-labelledby="at111-title" data-name="xxxx" data-code="AT111">
+      <img src="automobile/at111.png" alt="xxxx Poster" loading="lazy" />
+      <span class="sale-tag" aria-label="Sale">Sale</span>
+      <p id="at111-title">SKYLINE</p>
+      <p class="item-code">Item Code: <strong>AT111</strong></p>
+      <label for="size-select-AT111" class="sr-only">Select size for xxxx poster</label>
+      <select id="size-select-AT111" class="size-select" aria-label="Select Size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+      </select>
+      <div class="price-display">
+        <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+        <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+      </div>
+      <label for="qty-select-AT111" class="sr-only">Select quantity for xxxx poster</label>
+      <select id="qty-select-AT111" class="qty-select" aria-label="Select Quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+      <button class="add-to-cart-btn" onclick="addToCart('AT111')" aria-label="Add xxxx to cart">Add to Cart</button>
+    </article>
+<article class="product" role="region" aria-labelledby="at162-title" data-name="xxxx" data-code="AT162">
+  <img src="automobile/at162.png" alt="xxxx Poster" loading="lazy" />
+  <span class="sale-tag" aria-label="Sale">Sale</span>
+  <p id="at162-title">GT650</p>
+  <p class="item-code">Item Code: <strong>AT162</strong></p>
+  <label for="size-select-AT162" class="sr-only">Select size for xxxx poster</label>
+  <select id="size-select-AT162" class="size-select" aria-label="Select Size">
+    <option value="A4">A4</option>
+    <option value="A3">A3</option>
+  </select>
+  <div class="price-display">
+    <span>A4 Price: <strong>₹40</strong> <s>₹60</s></span>
+    <span>A3 Price: <strong>₹50</strong> <s>₹80</s></span>
+  </div>
+  <label for="qty-select-AT162" class="sr-only">Select quantity for xxxx poster</label>
+  <select id="qty-select-AT162" class="qty-select" aria-label="Select Quantity">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+    <option value="5">5</option>
+    <option value="6">6</option>
+    <option value="7">7</option>
+    <option value="8">8</option>
+    <option value="9">9</option>
+    <option value="10">10</option>
+  </select>
+  <button class="add-to-cart-btn" onclick="addToCart('AT162')" aria-label="Add xxxx to cart">Add to Cart</button>
+</article>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </section>
+</main>
+
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer-content">
+      <section class="footer-section about" aria-labelledby="about-us-heading">
+        <h3 id="about-us-heading">About Us</h3>
+        <p>
+          Welcome to <strong>ONE & ONLY Posters</strong>, your go-to destination for high-quality, creative, and affordable posters.
+        </p>
+        <p>
+          We believe that every wall has a story to tell, and our mission is to help you tell yours through unique designs, vibrant prints, and top-notch materials.
+        </p>
+      </section>
+
+      <section class="footer-section contact" aria-labelledby="contact-us-heading">
+        <h3 id="contact-us-heading">Contact Us</h3>
+        <p>📞 +91-7448467342</p>
+        <p>📱 WhatsApp: +91-7448467342</p>
+        <div class="social-icons" role="navigation" aria-label="Social media links">
+          <a href="https://www.instagram.com/onendonly_official?igsh=cnJxbHFhNGkxNmdm" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </section>
+
+      <section class="footer-section policies" aria-labelledby="policies-heading">
+        <h3 id="policies-heading">Policies</h3>
+        <ul class="collapsible-list">
+          <li>
+            <button class="collapsible-header" onclick="toggleCollapsible('terms')" aria-expanded="false" aria-controls="terms">
+              Terms & Conditions <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div id="terms" class="collapsible-content" hidden>
+              <p>By accessing and using the <strong>1 & ONLY Posters</strong> website, you agree to the following terms and conditions:</p>
+              <ul>
+                <li>Product Information: All images on the website are for representation purposes. Actual product colors may vary slightly due to different screen settings.</li>
+                <li>Pricing: Prices are listed in INR and are subject to change without prior notice.</li>
+                <li>Orders: Orders are processed once payment or 'Pay on Delivery' confirmation is received.</li>
+                <li>Offers: The Buy 10 Posters, Get 4 Free offer applies only to same-size orders (A3 or A4).</li>
+                <li>Copyright: All designs are the intellectual property of <strong>1 & ONLY Posters</strong> and cannot be reproduced without permission.</li>
+                <li>Liability: We are not responsible for damage caused by mishandling after delivery.</li>
+              </ul>
+            </div>
+          </li>
+          <!-- Additional collapsible items similarly structured -->
+          <!-- Shipping Policy -->
+          <li>
+            <button class="collapsible-header" onclick="toggleCollapsible('shipping')" aria-expanded="false" aria-controls="shipping">
+              Shipping Policy <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div id="shipping" class="collapsible-content" hidden>
+              <h4>Shipping:</h4>
+              <ul>
+                <li>Delivery Time: Usually 3-7 business days after order confirmation.</li>
+                <li>Free Delivery within PSGCAS.</li>
+                <li>Carefully packed to ensure no damage during transit.</li>
+                <li>Tracking details will be provided once the order is dispatched.</li>
+                <li>While we assist with delivery tracking, we are not liable for third-party courier delays.</li>
+              </ul>
+            </div>
+          </li>
+          <!-- Cancellation Policy -->
+          <li>
+            <button class="collapsible-header" onclick="toggleCollapsible('cancellation')" aria-expanded="false" aria-controls="cancellation">
+              Cancellation Policy <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div id="cancellation" class="collapsible-content" hidden>
+              <h4>Cancellation:</h4>
+              <ul>
+                <li>Orders can be canceled within 6 hours of placement for a full refund.</li>
+                <li>Cancellations after this period may not be eligible for a refund if printing has already begun.</li>
+              </ul>
+            </div>
+          </li>
+          <!-- Fan Art Disclaimer -->
+          <li>
+            <button class="collapsible-header" onclick="toggleCollapsible('fan-art')" aria-expanded="false" aria-controls="fan-art">
+              Fan Art Disclaimer <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div id="fan-art" class="collapsible-content" hidden>
+              <p>Some artwork featured on our website is fan art created by independent artists.</p>
+              <p>Unless specifically stated otherwise, these posters are not official merchandise and are not affiliated with, endorsed, or sponsored by the original creators, brands, or copyright holders.</p>
+              <p>All trademarks, characters, and imagery are the property of their respective owners and are used under fair use for artistic expression.</p>
+              <p>If you are a copyright holder and believe your work has been used without proper credit or permission, please email us at <strong>rights@1andonlyposters.com</strong>, and we will take immediate action.</p>
+            </div>
+          </li>
+          <!-- FAQs -->
+          <li>
+            <button class="collapsible-header" onclick="toggleCollapsible('faqs')" aria-expanded="false" aria-controls="faqs">
+              FAQs <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div id="faqs" class="collapsible-content" hidden>
+              <ol>
+                <li>
+                  <strong>Do you offer custom posters?</strong>
+                  <p>Yes - share your design or idea, and we'll create a poster just for you.</p>
+                </li>
+                <li>
+                  <strong>How does the "Buy 10, Get 4 Free" offer work?</strong>
+                  <p>Buy 10 posters of the same size (A3 or A4), and 4 extra posters will be added to your package free.</p>
+                </li>
+                <li>
+                  <strong>Do your prices include delivery?</strong>
+                  <p>Yes, delivery is free within PSGCAS. Charges may apply for other locations.</p>
+                </li>
+                <li>
+                  <strong>What poster sizes are available?</strong>
+                  <p>We currently provide A3 and A4 sizes.</p>
+                </li>
+                <li>
+                  <strong>What payment options do you offer?</strong>
+                  <p>Pay on Delivery, UPI, and bank transfers.</p>
+                </li>
+                <li>
+                  <strong>What if my poster is damaged in delivery?</strong>
+                  <p>Contact us within 24 hours with photos, and we'll replace it.</p>
+                </li>
+              </ol>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 <strong>1 & ONLY Posters</strong>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script-home.js"></script>
+</body>
+</html>
